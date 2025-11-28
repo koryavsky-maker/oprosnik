@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Опросник", "Опросник.csproj", "{4E60629E-0F89-473B-9EBE-814E5BA94C72}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E60629E-0F89-473B-9EBE-814E5BA94C72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E60629E-0F89-473B-9EBE-814E5BA94C72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E60629E-0F89-473B-9EBE-814E5BA94C72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E60629E-0F89-473B-9EBE-814E5BA94C72}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81854857-00A0-4E9D-BEF4-BD6C66AB6B85}
+	EndGlobalSection
+EndGlobal

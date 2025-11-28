@@ -1,0 +1,6 @@
+@Опросник_HostAddress = http://localhost:5190
+
+GET {{Опросник_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
